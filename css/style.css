@@ -886,7 +886,7 @@ section { background: transparent; overflow: hidden; position: relative; z-index
     height: 324px;
     margin-left: -126px;
     margin-top: -162px;
-    transform: rotateY(calc(var(--i) * 60deg)) translateZ(380px);
+    transform: rotateY(calc(var(--i) * (360deg / 7))) translateZ(380px);
     cursor: pointer;
 }
 
@@ -1031,7 +1031,7 @@ section { background: transparent; overflow: hidden; position: relative; z-index
         height: 288px;
         margin-left: -112px;
         margin-top: -144px;
-        transform: rotateY(calc(var(--i) * 60deg)) translateZ(335px);
+        transform: rotateY(calc(var(--i) * (360deg / 7))) translateZ(335px);
     }
     .ci-img { height: 167px; }
 }
@@ -1050,7 +1050,7 @@ section { background: transparent; overflow: hidden; position: relative; z-index
         height: 266px;
         margin-left: -104px;
         margin-top: -133px;
-        transform: rotateY(calc(var(--i) * 60deg)) translateZ(290px);
+        transform: rotateY(calc(var(--i) * (360deg / 7))) translateZ(290px);
     }
     .ci-img { height: 150px; }
     .carousel-wrapper { padding: 2rem 3rem 4rem; }
@@ -1064,7 +1064,7 @@ section { background: transparent; overflow: hidden; position: relative; z-index
         height: 236px;
         margin-left: -90px;
         margin-top: -118px;
-        transform: rotateY(calc(var(--i) * 60deg)) translateZ(245px);
+        transform: rotateY(calc(var(--i) * (360deg / 7))) translateZ(245px);
     }
     .ci-img { height: 133px; }
     .ci-title { font-size: 1rem; }
